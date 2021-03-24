@@ -1,7 +1,7 @@
 Welcome to the Group5 wiki!
 
-* **Projektledare** Länk för mer information
+* **Projektledning och struktur** Länk för mer information
 
-* **Design/Test** [Länk](https://github.com/simonves/Group5/wiki/Design-and-Testing) för mer information
+* **Design och Test** [Länk](https://github.com/simonves/Group5/wiki/Design-and-Testing) för mer information
 
-* **Aktitekt/Krav** Länk för mer information
+* **Aktitektur och krav** Länk för mer information
